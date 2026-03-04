@@ -1,0 +1,13 @@
+Book
+Patron (implements Observer)
+LibraryBranch
+BookRepository (interface)
+InMemoryBookRepository (implements BookRepository)
+SearchStrategy (interface)
+TitleSearchStrategy
+AuthorSearchStrategy
+RecommendationStrategy (interface)
+AuthorBasedRecommendation
+LendingService
+ReservationService
+BookFactory
